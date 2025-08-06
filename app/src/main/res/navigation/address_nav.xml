@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/addressDetails"
+    android:id="@+id/address_nav">
+
+    <fragment
+        android:id="@+id/addressDetails"
+        android:name="com.machinecode.testaddressui.AddressDetailsFragment"
+        android:label="AddressDetails"
+        tools:layout="@layout/fragment_address_details"/>
+</navigation>
